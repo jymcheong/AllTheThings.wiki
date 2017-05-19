@@ -20,7 +20,7 @@ Outline of least effort/pain approach. Since we are testing against HIPS & App-W
 
     ![](https://github.com/jymcheong/AllTheThings/blob/master/screenshot-2017-05-16-112104.png?raw=true)
 
-7.  Build the solution, should NOT have errors. Ensure your AllTheThing solution can build in the first place.
+7.  Build the solution, should NOT have errors. Ensure your AllTheThing solution can build in the first place. Most likely you will hit error if RGiesecke package isn't installed. @Subtee was kind enough to include in his repo, just add RGiesecke assembly & solution building should work.
 
 8.  Setup Meterpreter Listener to test it
 
