@@ -1,12 +1,12 @@
 ## Incorporating Veil-3 C# Reverse_HTTPS source into AllTheThings
 
-Outline of least effort/pain approach.
+Outline of least effort/pain approach. Since we are testing several HIPS, I decide not to go for shellcode way...
 
 1.  Assuming Veil-3 was installed, use Pure C# Reverse HTTPS Stager: 
 
 ![](https://github.com/jymcheong/AllTheThings/blob/master/screenshot-2017-05-16-111218.png?raw=true)
 
-2.  Set up the options to generate the payload, default source is eg. **_/usr/share/veil-output/source/payload.cs_**
+2.  Set up the options to generate the payload, default source path is **_/usr/share/veil-output/source/payload.cs_**
 
 3.  Add payload.cs into AllTheThings Visual Studio project.
 
