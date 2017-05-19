@@ -2,7 +2,7 @@
 
 Outline of least effort/pain approach.
 
-1.  Assuming installation of Veil-3 is done, use Pure C# Reverse... Stager: 
+1.  Assuming installation of Veil-3 is done, use Pure C# Reverse HTTPS Stager: 
 
 ![](https://github.com/jymcheong/AllTheThings/blob/master/screenshot-2017-05-16-111218.png?raw=true)
 
