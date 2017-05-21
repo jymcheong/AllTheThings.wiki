@@ -1,4 +1,4 @@
-## Incorporating Veil-3 C# Reverse_HTTPS source into AllTheThings
+## Incorporating Veil-3 Pure C# Reverse_HTTPS source into AllTheThings
 
 Outline of least effort/pain approach. We are testing against HIPS & App-Whitelisting so I chose not to shellcode or drop-&-run...
 
