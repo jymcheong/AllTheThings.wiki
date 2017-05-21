@@ -1,6 +1,6 @@
 ## Incorporating Veil-3 C# Reverse_HTTPS source into AllTheThings
 
-Outline of least effort/pain approach. Since we are testing against HIPS & App-Whitelisting, I chose not to shellcode or drop-&-run...
+Outline of least effort/pain approach. We are testing against HIPS & App-Whitelisting so I chose not to shellcode or drop-&-run...
 
 1.  Assuming Veil-3 was installed, use Pure C# Reverse HTTPS Stager: 
 
